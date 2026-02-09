@@ -103,7 +103,6 @@ Intuitive, engagement-driven interface designs that create exceptional user expe
 - **MD Jubayer Hossain** - Backend Developer
 - **MD Jahidul Alam Rassel** - Mobile App Developer
 - **Md Shakil** - Frontend & Shopify Developer
-- **Md. Emon** - Frontend Developer
 - **Md. Asikuzzaman** - Frontend Developer
 
 ---
@@ -142,12 +141,12 @@ And many more across **40+ countries**
 
 ## 🛠️ Technology Stack
 
-- **Frontend**: React, Vue.js, Angular
-- **Backend**: Laravel, Node.js, PHP
-- **Mobile**: iOS, Android, React Native
+- **Frontend**: React, NextJS, Vue.js, Angular
+- **Backend**: Laravel, Node.js, NestJS, PHP, Golang, Java, C# .NET
+- **Mobile**: React Native, Expo, Flutter, iOS, Android, 
 - **E-Commerce**: Shopify, WooCommerce, Custom Solutions
 - **CMS**: WordPress, Custom CMS
-- **Cloud & DevOps**: AWS, Digital Ocean, CI/CD
+- **Cloud & DevOps**: AWS, Digital Ocean, CI/CD, Docker, VPS, Vercel
 
 ---
 
